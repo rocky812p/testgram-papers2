@@ -1,0 +1,35 @@
+{
+  "schema": 2,
+  "repoSlug": "rocky812p\/testgram-papers2",
+  "manifestVersion": 1,
+  "updatedAtMillis": 1796661946080,
+  "connectedRepos": [
+    "https:\/\/github.com\/rocky812p\/testgram-papers#main",
+    "https:\/\/github.com\/rocky812p\/testgram-papers2#main"
+  ],
+  "papers": [
+    {
+      "testId": "v9_paper_army_agniveer_2024_20240425_tier_1_shift_2",
+      "version": 1,
+      "versionTimestamp": 1796661946079,
+      "titleEn": "Army Agniveer GD 2024 (25 Apr, Shift 2)",
+      "titleHi": "Army Agniveer GD 2024 (25 Apr, Shift 2)",
+      "exam": "Army Agniveer",
+      "year": 2024,
+      "shift": "Shift 2",
+      "tier": "Tier 1",
+      "examDate": "2024-04-25",
+      "formatMode": "FULL_LENGTH",
+      "statusBadge": "LIVE",
+      "examTargetDate": "10 Mar 2027",
+      "durationMinutes": 60,
+      "totalMarks": 100,
+      "positiveMarks": 2,
+      "negativeMarks": 0,
+      "negativeMarkingRatio": 0,
+      "questionCount": 50,
+      "isActive": true,
+      "packPath": "papers\/v9_paper_army_agniveer_2024_20240425_tier_1_shift_2.json"
+    }
+  ]
+}
