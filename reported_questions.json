@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_cgl_2026_20261001_tier_1_shift_1_q74_15816ab57fc0",
+      "questionId": "v9_paper_ssc_cgl_2026_20261001_tier_1_shift_1_q74",
+      "testId": "v9_paper_ssc_cgl_2026_20261001_tier_1_shift_1",
+      "questionOrder": 74,
+      "exam": "SSC CGL",
+      "subject": "Maths",
+      "userId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+      "reporterName": "Ankit Singh",
+      "issueType": "Typo",
+      "comment": "प्रश्न #74 में Typo की समस्या",
+      "questionSnippet": "Two identical circles, each of radius r, are placed such that the distance between their centers is d. What is the ratio of the length of their direct common tangent segment to the distance between their centers?",
+      "status": "OPEN",
+      "createdAtMillis": 1796702179203
+    },
+    {
       "reportId": "rep_v9_paper_ssc_cgl_2026_20261001_tier_1_shift_1_q74_a4d4425ca6b1",
       "questionId": "v9_paper_ssc_cgl_2026_20261001_tier_1_shift_1_q74",
       "testId": "v9_paper_ssc_cgl_2026_20261001_tier_1_shift_1",
