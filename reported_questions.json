@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_cgl_2026_20261001_tier_1_shift_1_q53_ea1dd3e95dd5",
+      "questionId": "v9_paper_ssc_cgl_2026_20261001_tier_1_shift_1_q53",
+      "testId": "v9_paper_ssc_cgl_2026_20261001_tier_1_shift_1",
+      "questionOrder": 53,
+      "exam": "SSC CGL",
+      "subject": "Maths",
+      "userId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+      "reporterName": "Ankit Singh",
+      "issueType": "Typo",
+      "comment": "प्रश्न #53 में Typo की समस्या",
+      "questionSnippet": "If a * b = a + b + ab, then 3 * 5 - 2 * 4 is equal to?",
+      "status": "OPEN",
+      "createdAtMillis": 1796701814592
+    },
+    {
       "reportId": "rep_v9_paper_ssc_gd_2025_20250210_tier_1_shift_1_q_3_dd5dec35ce46",
       "questionId": "v9_paper_ssc_gd_2025_20250210_tier_1_shift_1_q_3",
       "testId": "custom_practice_mock_1796700403120",
