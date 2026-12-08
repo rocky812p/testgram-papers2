@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_gd_2025_20250210_tier_1_shift_1_q_34_f591d085c3de",
+      "questionId": "v9_paper_ssc_gd_2025_20250210_tier_1_shift_1_q_34",
+      "testId": "custom_practice_mock_1796700403120",
+      "questionOrder": 3,
+      "exam": "SSC GD",
+      "subject": "Reasoning",
+      "userId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+      "reporterName": "Ankit Singh",
+      "issueType": "Typo",
+      "comment": "प्रश्न #3 में Typo की समस्या",
+      "questionSnippet": "[SSC GD 2025 • Tier 1 (Shift 1) Q14] Select the option that is related to the third number in the same way as the second number is related to the first: 7 : 343 :: 9 : ?",
+      "status": "OPEN",
+      "createdAtMillis": 1796700428021
+    },
+    {
       "reportId": "rep_v9_paper_ssc_cgl_2026_20261001_tier_1_shift_1_q12_0603922ed4d9",
       "questionId": "v9_paper_ssc_cgl_2026_20261001_tier_1_shift_1_q12",
       "testId": "v9_paper_ssc_cgl_2026_20261001_tier_1_shift_1",
