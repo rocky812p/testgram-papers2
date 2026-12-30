@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 8,
-  "versionTimestamp": 1798612056301,
+  "version": 9,
+  "versionTimestamp": 1798612930536,
   "test": {
     "testId": "v9_paper_army_agniveer_2024_20240425_tier_1_shift_2",
     "titleEn": "Army Agniveer GD 2024 (25 Apr, Shift 2)",
@@ -376,7 +376,7 @@
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Vishnu Deo Sai took oath as the Chief Minister of Chhattisgarh in December 2023 following the state assembly elections, succeeding Bhupesh Baghel. Shortcut: Bhupesh Baghel = Former CM; Dr. Raman Singh = Speaker of Chhattisgarh Assembly; Vishnu Deo Sai = CM. Note: He is the first tribal Chief Minister of Chhattisgarh from the BJP.",
-      "explanationHi": "चरण 1: दिसंबर 2023 में विधानसभा चुनावों के बाद भूपेश बघेल का स्थान लेते हुए विष्णुदेव साय ने छत्तीसगढ़ के मुख्यमंत्री के रूप में शपथ ली। Shortcut: भूपेश बघेल = पूर्व मुख्यमंत्री; डॉ. रमन सिंह = विधानसभा अध्यक्ष; विष्णुदेव साय = मुख्यमंत्री। Note: वे भाजपा से छत्तीसगढ़ के पहले आदिवासी मुख्यमंत्री हैं।",
+      "explanationHi": "चरण 1: दिसंबर 2023 में विधानसभा चुनावों के बाद भूपेश बघेल का स्थान लेते हुए विष्णु देव साय ने छत्तीसगढ़ के मुख्यमंत्री के रूप में शपथ ली। Shortcut: भूपेश बघेल = पूर्व मुख्यमंत्री; डॉ. रमन सिंह = विधानसभा अध्यक्ष; विष्णु देव साय = मुख्यमंत्री। Note: वे भाजपा से छत्तीसगढ़ के पहले आदिवासी मुख्यमंत्री हैं।",
       "topperAvgTimeSec": 22,
       "exam": "Army Agniveer",
       "year": 2024,
@@ -508,7 +508,7 @@
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Former NITI Aayog Vice-Chairman Dr. Arvind Panagariya was appointed as the Chairman of the 16th Finance Commission, which took effect in January 2024. Shortcut: 15th FC = N.K. Singh; 16th FC = Dr. Arvind Panagariya. Note: The Finance Commission is a constitutional body formed every 5 years under Article 280 of the Indian Constitution.",
-      "explanationHi": "चरण 1: नीति आयोग के पूर्व उपाध्यक्ष डॉ. अरविंद पनगढ़िया को जनवरी 2024 में 16वें वित्त आयोग का अध्यक्ष नियुक्त किया गया। Shortcut: 15वां वित्त आयोग = N. K. सिंह; 16वां वित्त आयोग = डॉ. अरविंद पनगढ़िया। Note: वित्त आयोग भारतीय संविधान के अनुच्छेद 280 के तहत प्रत्येक 5 वर्ष में गठित एक संवैधानिक निकाय है।",
+      "explanationHi": "चरण 1: नीति आयोग के पूर्व उपाध्यक्ष डॉ. अरविंद पनगढ़िया को जनवरी 2024 में 16वें वित्त आयोग का अध्यक्ष नियुक्त किया गया। Shortcut: 15वां वित्त आयोग = N.K. सिंह; 16वां वित्त आयोग = डॉ. अरविंद पनगढ़िया। Note: वित्त आयोग भारतीय संविधान के अनुच्छेद 280 के तहत प्रत्येक 5 वर्ष में गठित एक संवैधानिक निकाय है।",
       "topperAvgTimeSec": 22,
       "exam": "Army Agniveer",
       "year": 2024,
