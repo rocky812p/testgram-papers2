@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 7,
-  "versionTimestamp": 1798605226007,
+  "version": 8,
+  "versionTimestamp": 1798612056301,
   "test": {
     "testId": "v9_paper_army_agniveer_2024_20240425_tier_1_shift_2",
     "titleEn": "Army Agniveer GD 2024 (25 Apr, Shift 2)",
@@ -111,7 +111,7 @@
         "पंडिता रमाबाई"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: 'Gulamgiri' The book was composed by social reformer Mahatma Jyotiba Phule in Marathi language criticizing the caste system. Shortcut: Jyotiba Phule = Satyashodhak Samaj + Gulamgiri. Note: He dedicated this book to the people struggling to end black slavery in America.",
+      "explanationEn": "Step 1: The composition of the 'Gulamgiri' book was criticized by the caste system in Marathi language by Mahatma Jyotiba Fulle. Shortcut: Jyotiba Phule = Satya Samaj + Gulamgiri. Note: He dedicated this book to the people struggling to end black slavery in America.",
       "explanationHi": "चरण 1: 'Gulamgiri' पुस्तक की रचना समाज सुधारक महात्मा ज्योतिबा फुले द्वारा मराठी भाषा में जाति व्यवस्था की आलोचना करते हुए की गई थी। Shortcut: ज्योतिबा फुले = सत्यशोधक समाज + Gulamgiri। Note: उन्होंने यह पुस्तक अमेरिका में अश्वेत गुलामी को समाप्त करने के लिए संघर्ष कर रहे लोगों को समर्पित की थी।",
       "topperAvgTimeSec": 22,
       "exam": "Army Agniveer",
@@ -508,7 +508,7 @@
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Former NITI Aayog Vice-Chairman Dr. Arvind Panagariya was appointed as the Chairman of the 16th Finance Commission, which took effect in January 2024. Shortcut: 15th FC = N.K. Singh; 16th FC = Dr. Arvind Panagariya. Note: The Finance Commission is a constitutional body formed every 5 years under Article 280 of the Indian Constitution.",
-      "explanationHi": "चरण 1: नीति आयोग के पूर्व उपाध्यक्ष डॉ. अरविंद पनगढ़िया को जनवरी 2024 में 16वें वित्त आयोग का अध्यक्ष नियुक्त किया गया। Shortcut: 15वां वित्त आयोग = N.K. सिंह; 16वां वित्त आयोग = डॉ. अरविंद पनगढ़िया। Note: वित्त आयोग भारतीय संविधान के अनुच्छेद 280 के तहत प्रत्येक 5 वर्ष में गठित एक संवैधानिक निकाय है।",
+      "explanationHi": "चरण 1: नीति आयोग के पूर्व उपाध्यक्ष डॉ. अरविंद पनगढ़िया को जनवरी 2024 में 16वें वित्त आयोग का अध्यक्ष नियुक्त किया गया। Shortcut: 15वां वित्त आयोग = N. K. सिंह; 16वां वित्त आयोग = डॉ. अरविंद पनगढ़िया। Note: वित्त आयोग भारतीय संविधान के अनुच्छेद 280 के तहत प्रत्येक 5 वर्ष में गठित एक संवैधानिक निकाय है।",
       "topperAvgTimeSec": 22,
       "exam": "Army Agniveer",
       "year": 2024,
